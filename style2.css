@@ -551,3 +551,40 @@ html {
     padding: 25px 16px;
   }
 }
+@media (max-width: 768px) {
+
+  .testimonials-track-wrap {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  .testimonials-track {
+    width: 100%;
+    box-sizing: border-box;
+    gap: 15px;
+    padding: 12px 5px 25px;
+  }
+
+  .testi-card {
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 25px;
+  }
+
+  .testi-text {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .testi-author {
+    flex-wrap: wrap;
+  }
+
+  .testi-meta {
+    min-width: 0;
+  }
+
+}
