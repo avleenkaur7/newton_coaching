@@ -1331,7 +1331,42 @@ ul { list-style: none; }
   0% { transform: scale(1); opacity: 0.8; }
   100% { transform: scale(1.8); opacity: 0; }
 }
+/* Initially hide pictures after the first 6 */
+.gallery-item:nth-child(n+7) {
+  display: none;
+}
 
+/* Show all pictures when expanded */
+.gallery-grid.expanded .gallery-item {
+  display: inline-block;
+}
+
+/* Button positioning */
+.gallery-btn-wrap {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.gallery-toggle {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 13px 32px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.gallery-toggle:hover {
+  background: var(--gold);
+  transform: translateY(-3px);
+}
+
+.gallery-toggle i {
+  margin-left: 8px;
+}
 /* ══════════════════════════════════════════════════
    BACK TO TOP
    ══════════════════════════════════════════════════ */

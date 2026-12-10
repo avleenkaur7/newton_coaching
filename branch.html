@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Newton Coaching Centre second branch </title>
   <link rel="stylesheet" href="style2.css">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
   <!-- NAVBAR -->
@@ -15,6 +19,9 @@
       <a href="#home">Home</a>
       <a href="#subjects">Subjects</a>
       <a href="#contact">Contact</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#teachers">Faculty</a>
+      <a href="#testimonials">Review</a>
     </nav>
     <a href="tel:+910000000000" class="btn btn-gold">Call now</a>
   </header>
@@ -22,7 +29,7 @@
   <!-- HERO (centered) -->
   <section class="hero" id="home">
     <p class="tag">Admission open 2026-27 </p>
-    <h1 class = "branch_name">Newton Coaching Centre<br> Branch: Srinagar</h1>
+    <h1 class="branch_name">Newton Coaching Centre<br> Branch: Srinagar</h1>
     <p class="hero-text">Classes from 9th grade to graduation, taught by experienced teachers.</p>
     <div class="hero-buttons">
       <a href="tel:+910000000000" class="btn btn-gold">Call now</a>
@@ -32,10 +39,19 @@
 
   <!-- STATS -->
   <section class="stats">
-    <div class="card"><h2>15+</h2><p>Years of experience</p></div>
-    <div class="card"><h2>500+</h2><p>Students taught</p></div>
-    <div class="card"><h2>95%</h2><p>Success rate</p></div>
-    
+    <div class="card">
+      <h2>15+</h2>
+      <p>Years of experience</p>
+    </div>
+    <div class="card">
+      <h2>500+</h2>
+      <p>Students taught</p>
+    </div>
+    <div class="card">
+      <h2>95%</h2>
+      <p>Success rate</p>
+    </div>
+
   </section>
 
   <!-- SUBJECTS -->
@@ -66,28 +82,172 @@
         <p>+91 00000 00000<br>newtoncoachingSrinagarbranch@gmail.com</p>
       </div>
       <!-- Original branch -->
-   <div class="branch">
-        <span>Explore our other branches</span>
+      <div class="card">
+        <h3>Explore our other branches</h3>
         <a href="index.html" class="branch2">Know more →</a>
       </div>
     </div>
   </section>
-  <section class = "section">
-    <h2 class = "title">Our Teachers</h2>
-    <span class = "teacher">
-     <img src="images/abhijeet.jpg" alt="t1" width="200px" height = "200px">
+  <section class="section" id = "schedule">
+    <h2 class = "title">Class Schedule</h2>
+    <div class = info>
+
+        <div class=card>
+          <h3>Class 9th & 10th</h3>
+         <ul class="schedule-list">
+  <li><span>Mathematics</span><time>9:00–9:50 AM</time></li>
+  <li><span>Science</span><time>9:50–10:40 AM</time></li>
+  <li><span>Social Science</span><time>10:40–11:30 AM</time></li>
+  <li><span>English</span><time>11:30–12:20 PM</time></li>
+  <li><span>Hindi/Urdu</span><time>12:20–1:10 PM</time></li>
+</ul>
+          <b>Room: L1</b>
+        </div>
+        <div class = "card">
+          <h3>Class 11th & class 12th</h3>
+         <ul class="schedule-list">
+  <li><span>Mathematics</span><time>9:00–9:50 AM</time></li>
+  <li><span>Physics</span><time>9:50–10:40 AM</time></li>
+  <li><span>Chemistry</span><time>10:40–11:30 AM</time></li>
+  <li><span>Biology/Computer</span><time>11:30–12:20 PM</time></li>
+</ul>
+          <b>Room: L2</b>
+        </div>
+<div class="card">
+    <h3>B.Sc. Honours</h3>
+<ul class="schedule-list">
+  <li><span>Advanced Mathematics</span><time>1:10–2:00 PM</time></li>
+  <li><span>Physics (Hons)</span><time>2:00–2:50 PM</time></li>
+  <li><span>Chemistry (Hons)</span><time>2:50–3:40 PM</time></li>
+  <li><span>Statistics</span><time>3:40–4:30 PM</time></li>
+</ul>
+    <b>Room: L3</b>
+</div>
+      </div>
+  </section>
+  <section class="section" id = "teachers">
+    <h2 class="title">Our Teachers</h2>
+    <span class="teacher">
+      <img src="images/abhijeet.jpg" alt="t1" width="200px" height="200px">
     </span>
-    <span class = "teacher">
-     <img src="images/lavkush.jpg" alt="teacher2" width="200px" height = "200px">
+    <span class="teacher">
+      <img src="images/lavkush.jpg" alt="teacher2" width="200px" height="200px">
     </span>
-    <span class = "teacher">
-     <img src="images/madhurendra.jpg" alt="teacher3" width="200px" height = "200px">
+    <span class="teacher">
+      <img src="images/madhurendra.jpg" alt="teacher3" width="200px" height="200px">
     </span>
+    <!-- /Reviews by students -->
+  </section>
+    <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Student Stories</span>
+        <h2 class="section-title">What Our Students Say</h2>
+        <p class="section-sub">Real words from real achievers</p>
+      </div>
+      <div class="testimonials-track-wrap">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p class="testi-text">Newton Coaching Centre completely changed my approach to Mathematics. Sir's way of
+              explaining complex topics using real-life examples made everything click. I scored 98/100 in board exams!
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">AK</div>
+              <div class="testi-meta">
+                <strong>Amit Kumar</strong>
+                <span>Class 12 · BSEB Topper</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p class="testi-text">The doubt-clearing sessions are incredibly helpful. Er. Surendra Kumar sir never lets
+              you leave with an unresolved question. His dedication to each student is unmatched in this area.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PS</div>
+              <div class="testi-meta">
+                <strong>Priya Singh</strong>
+                <span>Class 10 · District Rank 3</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p class="testi-text">I was struggling with Physics in B.Sc first year. After joining Newton Coaching, not
+              only did my marks improve but I actually started enjoying the subject. Highly recommended for B.Sc
+              students!</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RK</div>
+              <div class="testi-meta">
+                <strong>Rohit Kashyap</strong>
+                <span>B.Sc (Hons) Physics</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p class="testi-text">The study material provided here is comprehensive and exam-focused. I cracked my Class
+              12 with First Division after just 6 months at Newton. Best coaching in East Champaran without a doubt!</p>
+            <div class="testi-author">
+              <div class="testi-avatar">NJ</div>
+              <div class="testi-meta">
+                <strong>Neha Jha</strong>
+                <span>Class 12 · I.Sc First Division</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p class="testi-text">What I love most is the small batch size. Sir personally checks every assignment. I
+              felt seen and supported throughout my preparation. Thank you Newton Coaching Centre!</p>
+            <div class="testi-author">
+              <div class="testi-avatar">VK</div>
+              <div class="testi-meta">
+                <strong>Vivek Kumar</strong>
+                <span>Class 9 · Top of Batch</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testi-nav">
+          <button class="testi-prev" id="testiPrev"><i class="fas fa-chevron-left"></i></button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-next" id="testiNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+
   </section>
   <!-- FOOTER -->
   <footer class="footer">
-    <p>© 2026 Your Coaching Centre · Branch Name</p>
-  </footer>
+    <p>© 2026 Newton Coaching Centre · Branch: Srinagar</p>
+    <p>
+            <strong>Email:</strong>
+            <a href="mailto:newtoncoaching@gmail.com" style="color: white; " onmouseover="this.style.color='gold'" onmouseleave="this.style.color = 'white'" >
+                newtoncoaching@gmail.com
+            </a>
+    </p>
+    <p>
+      <a href="https://www.youtube.com"
+      target="_blank" style="color: white; " onmouseover="this.style.color='gold'" onmouseleave="this.style.color = 'white' ">
+      Visit Our YouTube Channel <i class="fab fa-youtube"></i>
+    </a>
+  </p>
 
+  </footer>
+  <script src="script2.js"></script>
 </body>
+
 </html>

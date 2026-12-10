@@ -202,3 +202,22 @@ const heroStats = document.querySelector('.hero-stats');
 if (heroStats) statsObserver.observe(heroStats);
 
 });
+// Gallery
+document.addEventListener('DOMContentLoaded', function () {
+
+  const galleryGrid = document.querySelector('.gallery-grid');
+  const galleryToggle = document.getElementById('galleryToggle');
+
+  galleryToggle.addEventListener('click', function () {
+
+    galleryGrid.classList.toggle('expanded');
+
+    if (galleryGrid.classList.contains('expanded')) {
+      galleryToggle.innerHTML = 'See Less <i class="fas fa-chevron-up"></i>';
+    } else {
+      galleryToggle.innerHTML = 'See More <i class="fas fa-chevron-down"></i>';
+    }
+
+  });
+
+});
