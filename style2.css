@@ -130,7 +130,10 @@ html {
   box-shadow: 0 4px 14px rgba(15, 31, 61, 0.08);
   text-align: center;
 }
-
+.card p{
+  font-size: 15px;
+  font-weight: bold;
+}
 .card h3 {
   color: var(--navy);
   padding-bottom: 12px;
